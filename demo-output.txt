@@ -1,0 +1,26 @@
+DEMO — DO NOT SEND
+
+To: Acxiom UK
+Date: 29 December 2026
+Subject: UK GDPR request — erasure and objection to direct marketing
+
+Dear Data Protection team,
+
+My name is Alex Example.
+Email: alex@example.invalid
+
+I ask you to erase my personal data under Article 17 UK GDPR where a ground applies, and to confirm what has been erased. If you rely on an exemption or another legal basis to retain any data, please identify the data, the basis, and the retention period.
+Please also notify recipients to whom the data has been disclosed, as required by Article 19, unless that proves impossible or disproportionate, and tell me who those recipients are.
+
+I object under Article 21(2) UK GDPR to processing of my personal data for direct marketing, including profiling for that purpose. Please suppress my details for marketing and confirm this has been done. I understand a minimal suppression record may be kept to honour this objection.
+
+Please respond within one month of receipt. If you need further information to identify me, please explain exactly why each item is necessary. I will not send copies of identity documents unless that is genuinely proportionate.
+
+Yours faithfully,
+Alex Example
+
+---
+Before sending: check the recipient on the firm's own privacy page, include only identifiers they plausibly already hold, keep a copy, and record the date sent. Contacting a firm can confirm your details to it; consider a dedicated email alias.
+General information and templates only — not legal advice. Rights and exemptions vary; check ICO guidance for your situation.
+Registry version: 2026-12-29; broker entry last verified 2026-12-29.
+
